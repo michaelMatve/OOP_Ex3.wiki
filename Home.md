@@ -5,13 +5,15 @@ after we finished to write all the algorithms, we compared the algorithms in bot
 ### load function
 
 Ex3 1000 graph - 80 ms
-Ex2 1000 graph - 265 ms
+Ex2 1000 graph - 265 ms 
 
 Ex3 10000 graph - 534 ms
 Ex2 10000 graph - 582 ms
 
 Ex3 100000 graph - 6 sec 291 ms
 Ex2 100000 graph - 3 sec 191 ms
+
+![Load](https://user-images.githubusercontent.com/93864850/147578421-4c9fe6ee-fff1-4290-9e27-06662922bf83.png)
 
 ### save function
 
@@ -24,6 +26,8 @@ Ex2 10000 graph - 645 ms
 Ex3 100000 graph - 22 sec 713 ms
 Ex2 100000 graph - 4 sec 262 ms
 
+![Save](https://user-images.githubusercontent.com/93864850/147578502-5e29dbcf-27c3-4e95-818a-9b4f8e5f258b.png)
+
 ### shortest_path
 
 Ex3 1000 graph - 172 ms
@@ -34,6 +38,8 @@ Ex2 10000 graph - 210 ms
 
 Ex3 100000 graph - took to long
 Ex2 100000 graph - 4 sec 197 ms
+
+![ShortestPath](https://user-images.githubusercontent.com/93864850/147578517-9d99add2-27f6-468f-81df-8c562429c762.png)
 
 ### tsp
 
@@ -46,6 +52,8 @@ Ex2 10000 graph - 653 ms
 Ex3 100000 graph - took to long
 Ex2 100000 graph - 27 sec 774 ms
 
+![TSP](https://user-images.githubusercontent.com/93864850/147578526-ba68f2a0-fd4b-4671-af5d-83fbb0d9abaa.png)
+
 ### center_point
 
 Ex3 1000 graph - 1 min 49 sec ms
@@ -56,5 +64,7 @@ Ex2 10000 graph - took to long
 
 Ex3 100000 graph - took to long
 Ex2 100000 graph - took to long
+
+![CenterPoint](https://user-images.githubusercontent.com/93864850/147578537-88063d62-b471-4d78-9c86-7f1bedc27505.png)
 
 
